@@ -3,7 +3,6 @@
 
 - 🤖 Building **AI agents & automation** — tool-calling, workflows, LLM apps (RAG / prompts / model integration)
 - ⛓️ Web3 **Builder / DevOps** — nodes, contract deployment, infra & tooling
-- 🌱 Currently learning **React** · deepening **TypeScript**
 - 💬 Ask me about **AI agents, JavaScript/TypeScript, DevOps**
 - 😃 Always happy to break the ice in a new project
 
